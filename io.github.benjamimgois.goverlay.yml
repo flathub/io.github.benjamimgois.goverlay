@@ -167,8 +167,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/benjamimgois/goverlay.git
-        tag: 2.0
-        commit: 1e9b46858e7e6e9f692fa7f3f0502b5ce6851b62
+        tag: 2.1.1
+        commit: c1fa038356e991d2032b51220ac1d1ea278df217
     build-commands:
       - |
         # Use Flatpak-compatible launcher script
